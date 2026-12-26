@@ -37,7 +37,7 @@ section { padding: var(--gap) max(var(--gut), calc((100vw - 1440px) / 2)); }
 figcaption { margin-top: 12px; font-size: 1rem; color: var(--soft); } .work h3 { margin-top: 28px; } .work h2 + h3 { margin-top: 36px; } .work p { margin-top: 4px; color: var(--soft); max-width: 38ch; }
 
 .story { background: #fff; } .story ol { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px clamp(20px, 2.4vw, 40px); }
-.lead { padding-bottom: 56px; } .lead p { margin-top: 20px; max-width: 44ch; font-size: 1.1875rem; color: var(--soft); }
+.lead { padding-bottom: 56px; } .lead h2 { max-width: 16ch; } .lead p { margin-top: 20px; max-width: 62ch; font-size: 1.25rem; color: var(--soft); }
 .story img { width: 100%; border-radius: var(--r); aspect-ratio: 4 / 5; object-fit: cover; margin-bottom: 18px; } .story li p { color: var(--soft); max-width: 32ch; font-size: 1.0625rem; } .story li .gen { color: var(--green); font-weight: 600; margin-block: 2px 8px; }
 
 .contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: clamp(32px, 5vw, 88px); } .contact > div > p { margin: 18px 0 28px; max-width: 40ch; color: var(--soft); }
