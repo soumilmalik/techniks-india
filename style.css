@@ -25,7 +25,7 @@ section { padding: clamp(12px, 1.4vw, 20px) max(var(--gut), calc((100vw - 1160px
 
 .hero { text-align: center; padding-block: clamp(48px, 5vw, 76px) 0; background: radial-gradient(ellipse 52% 40% at 50% 60%, #29292d, #1a1a1d 45%, #0d0d0f 78%, transparent) var(--black); }
 .hero .row { margin-top: 32px; } .stage { width: min(100%, 720px); margin: clamp(32px, 3.6vw, 52px) auto 0; }
-.points { display: flex; justify-content: center; gap: 16px 52px; margin-top: clamp(28px, 3vw, 40px); font-size: 1.125rem; font-weight: 500; letter-spacing: -.01em; } .points li { display: flex; align-items: center; gap: 10px; } .points svg { width: 26px; height: 26px; color: var(--gold); }
+.points { display: flex; justify-content: center; gap: 16px 40px; margin-top: clamp(28px, 3vw, 40px); font-size: 1.125rem; font-weight: 500; letter-spacing: -.01em; } .points li { display: flex; align-items: center; gap: 10px; } .points svg { width: 26px; height: 26px; color: var(--gold); }
 
 .about { text-align: center; } .about h2 { font-size: clamp(2.125rem, 4vw, 3.5rem); margin-bottom: clamp(24px, 2.6vw, 36px); } .about p { max-width: 45em; margin-inline: auto; font-size: clamp(1.1875rem, 1.75vw, 1.5625rem); line-height: 1.7; letter-spacing: -.012em; color: #26272c; } .about p + p { margin-top: 1.2em; }
 
@@ -43,6 +43,7 @@ address a { text-decoration: none; } address a:hover { color: var(--gold); text-
 iframe { display: block; width: 100%; height: clamp(360px, 38vw, 500px); border: 0; border-radius: var(--r); background: #e9eaec; }
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 36px; padding: 12px max(var(--gut), calc((100vw - 1160px) / 2)) 36px; font-size: .9375rem; color: var(--silver); } footer a { color: #fff; text-underline-offset: .2em; } footer a:hover { color: var(--gold); }
 
+@media (max-width: 1120px) { .points { display: grid; grid-template-columns: repeat(2, max-content); gap: 16px 48px; } }
 @media (max-width: 960px) {
   .nav { display: none; } .top { gap: 8px; } .top > .btn { margin-left: auto; }
   .menu { display: block; } .menu summary { display: grid; place-content: center; gap: 7px; width: 44px; height: 44px; margin-right: -10px; cursor: pointer; list-style: none; } .menu summary::-webkit-details-marker { display: none; }
@@ -51,9 +52,10 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4p
   .family { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
-  .points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; font-size: .9375rem; line-height: 1.35; } .points li { flex-direction: column; } address { grid-template-columns: 1fr; gap: 12px; } .logos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .logos img { width: 74%; }
+  address { grid-template-columns: 1fr; gap: 12px; } .logos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .logos img { width: 74%; }
 }
 @media (max-width: 560px) {
+  .points { grid-template-columns: 1fr 1fr; gap: 20px 12px; font-size: .9375rem; line-height: 1.35; } .points li { flex-direction: column; gap: 8px; }
   :root { --bar: 64px; --r: 16px; } .brand { font-size: 1rem; gap: 10px; } .brand img { height: 34px; } .top > .btn { padding-inline: 14px; } .top > .btn span { display: none; }
   address p, dl, .welcome { font-size: 1.0625rem; } .family { gap: 32px 14px; } .family h3 { font-size: 1rem; } .family p { font-size: .9375rem; } .family img { margin-bottom: 14px; } .row .btn { padding-inline: 20px; } dl { gap: 0 12px; font-size: 1rem; letter-spacing: -.02em; } dd { white-space: nowrap; } .logos .bellavita img, .logos .gillette img { width: 66%; } footer { display: block; }
 }
